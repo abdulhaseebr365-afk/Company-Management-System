@@ -32,5 +32,5 @@ This project is developed as an academic programming project.
 
 ## Contributors
 - Rukhsar Ahmed
-- Abdul Haeeb
+- Abdul Haseeb
 
